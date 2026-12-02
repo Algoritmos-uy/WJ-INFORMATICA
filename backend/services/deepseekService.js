@@ -1,7 +1,7 @@
 import { env } from '../config/env.js';
 
 const DEEPSEEK_URL = 'https://api.deepseek.com/v1/chat/completions';
-const MAX_TOKENS   = 500;
+const MAX_TOKENS   = 800;
 const TEMPERATURE  = 0.7;
 const TIMEOUT_MS   = 30_000;
 
